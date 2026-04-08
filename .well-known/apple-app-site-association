@@ -1,0 +1,19 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["7826PAS33R.Ralf-Lohrmann.Geldtracker"],
+        "components": [
+          {
+            "/": "/geldtracker/categories",
+            "comment": "Opens the Categories view"
+          },
+          {
+            "/": "/geldtracker/*",
+            "comment": "Reserved for future Geldtracker deep links"
+          }
+        ]
+      }
+    ]
+  }
+}
